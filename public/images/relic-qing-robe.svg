@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-label="Qing dragon robe">
+  <rect width="640" height="400" fill="#5a4508"/>
+  <path fill="#f0c53a" d="M210 70c70-35 230-35 300 0 26 16 40 45 35 85L520 320H200L180 155c-5-40 10-70 30-85z"/>
+  <path fill="none" stroke="#7a5a10" stroke-width="8" d="M250 140c50-35 180-35 230 0M240 200c60-30 200-30 250 0M255 260c45-18 170-18 210 0"/>
+  <circle cx="360" cy="170" r="28" fill="#fff1b0"/>
+  <path fill="#8a6410" d="M340 160c8-12 28-12 36 0 4 8-2 16-10 18h-16c-8-2-14-10-10-18z"/>
+  <text x="28" y="370" fill="#ffe9a0" font-family="Georgia, serif" font-size="26">Dragon Robe</text>
+</svg>

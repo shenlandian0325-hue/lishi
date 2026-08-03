@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-label="Ru ware bowl">
+  <rect width="640" height="400" fill="#1d3d3b"/>
+  <ellipse cx="320" cy="300" rx="140" ry="22" fill="#000" opacity="0.25"/>
+  <path fill="#8fd0c8" d="M190 140c10-40 50-70 130-70s120 30 130 70c8 55-20 120-70 140H260c-50-20-78-85-70-140z"/>
+  <ellipse cx="320" cy="145" rx="105" ry="28" fill="#b7e8e1"/>
+  <ellipse cx="320" cy="145" rx="70" ry="16" fill="#6fb8b0"/>
+  <path fill="none" stroke="#d7fffa" stroke-width="2" d="M230 200 Q320 230 410 200" opacity="0.5"/>
+  <text x="28" y="370" fill="#d9fffa" font-family="Georgia, serif" font-size="26">Ru Ware</text>
+</svg>

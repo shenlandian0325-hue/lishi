@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-label="Ming blue and white vase">
+  <rect width="640" height="400" fill="#4a1714"/>
+  <ellipse cx="320" cy="330" rx="90" ry="16" fill="#000" opacity="0.3"/>
+  <path fill="#f5f8ff" d="M250 300c-8-90 15-180 70-190s85 90 78 190c-2 20-20 30-45 30H295c-26 0-43-10-45-30z"/>
+  <path fill="none" stroke="#2f5aad" stroke-width="8" d="M285 150c25-12 60-12 85 0M278 200c35-18 75-18 100 0M275 250c38-16 85-16 110 0"/>
+  <circle cx="320" cy="165" r="16" fill="none" stroke="#1f458c" stroke-width="6"/>
+  <ellipse cx="320" cy="112" rx="28" ry="10" fill="#e8eef8"/>
+  <text x="28" y="370" fill="#ffd9ce" font-family="Georgia, serif" font-size="26">Ming Blue-White</text>
+</svg>

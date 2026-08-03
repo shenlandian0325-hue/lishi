@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-label="Ming dress ranks">
+  <rect width="640" height="400" fill="#3a1512"/>
+  <text x="40" y="48" fill="#ffd9ce" font-family="Georgia, serif" font-size="28" letter-spacing="3">MING DRESS RANKS</text>
+  <rect x="36" y="80" width="130" height="240" rx="14" fill="#9b1b1b" stroke="#f0b8aa" stroke-width="2"/>
+  <rect x="182" y="80" width="130" height="240" rx="14" fill="#c0392b" stroke="#f0b8aa" stroke-width="2"/>
+  <rect x="328" y="80" width="130" height="240" rx="14" fill="#e2604e" stroke="#f0b8aa" stroke-width="2"/>
+  <rect x="474" y="80" width="130" height="240" rx="14" fill="#d48a7a" stroke="#f0b8aa" stroke-width="2"/>
+  <text x="55" y="350" fill="#f0b8aa" font-size="14">Emperor</text>
+  <text x="215" y="350" fill="#f0b8aa" font-size="14">Civil</text>
+  <text x="365" y="350" fill="#f0b8aa" font-size="14">Military</text>
+  <text x="515" y="350" fill="#f0b8aa" font-size="14">Scholar</text>
+</svg>

@@ -1,0 +1,31 @@
+# dependencies
+node_modules/
+node/
+
+# build
+dist/
+dist-ssr/
+
+# logs & local
+*.log
+npm-debug.log*
+.dev.log
+dev.log
+preview_*.log
+
+# env / secrets
+.env
+.env.*
+!.env.example
+
+# editor / OS
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# misc
+*.local
+.cache/
+coverage/

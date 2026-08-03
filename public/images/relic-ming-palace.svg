@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-label="Forbidden City">
+  <rect width="640" height="400" fill="#4a1714"/>
+  <rect x="90" y="170" width="460" height="130" fill="#8b221c"/>
+  <path d="M60 170 L320 70 L580 170 Z" fill="#e74c3c"/>
+  <path d="M110 170 L320 95 L530 170" fill="none" stroke="#ffd7c8" stroke-width="3" opacity="0.6"/>
+  <g fill="#ffe8dc">
+    <rect x="180" y="210" width="40" height="70"/>
+    <rect x="300" y="200" width="50" height="80"/>
+    <rect x="430" y="210" width="40" height="70"/>
+  </g>
+  <rect x="50" y="300" width="540" height="18" fill="#c0392b"/>
+  <text x="28" y="370" fill="#ffd9ce" font-family="Georgia, serif" font-size="26">Forbidden City</text>
+</svg>

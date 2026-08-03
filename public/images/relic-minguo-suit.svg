@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-label="Zhongshan suit">
+  <rect width="640" height="400" fill="#2b3548"/>
+  <circle cx="320" cy="110" r="48" fill="#eef2f8"/>
+  <path fill="#6b7fa0" d="M210 180c30-40 90-55 110-55s80 15 110 55c20 25 30 70 30 110H180c0-40 10-85 30-110z"/>
+  <rect x="280" y="205" width="80" height="12" rx="3" fill="#d7e0ef"/>
+  <rect x="295" y="230" width="50" height="10" rx="3" fill="#b4c2d8"/>
+  <rect x="250" y="255" width="28" height="28" rx="4" fill="#c5cede"/>
+  <rect x="362" y="255" width="28" height="28" rx="4" fill="#c5cede"/>
+  <text x="28" y="370" fill="#e4eaf4" font-family="Georgia, serif" font-size="26">Zhongshan Suit</text>
+</svg>

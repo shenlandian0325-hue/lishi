@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-label="Yuan dress ranks">
+  <rect width="640" height="400" fill="#1a2744"/>
+  <text x="40" y="48" fill="#dce6ff" font-family="Georgia, serif" font-size="28" letter-spacing="3">YUAN DRESS RANKS</text>
+  <rect x="36" y="80" width="130" height="240" rx="14" fill="#2a3d6b" stroke="#b4c6ef" stroke-width="2"/>
+  <rect x="182" y="80" width="130" height="240" rx="14" fill="#3d5a99" stroke="#b4c6ef" stroke-width="2"/>
+  <rect x="328" y="80" width="130" height="240" rx="14" fill="#5a7ab8" stroke="#b4c6ef" stroke-width="2"/>
+  <rect x="474" y="80" width="130" height="240" rx="14" fill="#8aa0c9" stroke="#b4c6ef" stroke-width="2"/>
+  <text x="55" y="350" fill="#b4c6ef" font-size="14">Emperor</text>
+  <text x="205" y="350" fill="#b4c6ef" font-size="14">Mongol</text>
+  <text x="360" y="350" fill="#b4c6ef" font-size="14">Semu</text>
+  <text x="515" y="350" fill="#b4c6ef" font-size="14">Han</text>
+</svg>

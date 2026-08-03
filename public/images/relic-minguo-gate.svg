@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-label="Tiananmen">
+  <rect width="640" height="400" fill="#2b3548"/>
+  <rect x="80" y="180" width="480" height="120" fill="#8b2e24"/>
+  <path d="M50 180 L320 80 L590 180 Z" fill="#c0392b"/>
+  <g fill="#f5d9c8">
+    <rect x="150" y="210" width="40" height="60"/>
+    <rect x="250" y="210" width="40" height="60"/>
+    <rect x="350" y="210" width="40" height="60"/>
+    <rect x="450" y="210" width="40" height="60"/>
+  </g>
+  <rect x="40" y="300" width="560" height="20" fill="#a33a30"/>
+  <circle cx="320" cy="145" r="18" fill="#f0c84a"/>
+  <text x="28" y="370" fill="#e4eaf4" font-family="Georgia, serif" font-size="26">Tiananmen</text>
+</svg>

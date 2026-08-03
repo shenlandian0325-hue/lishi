@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-label="Republic era cover">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#3d4d68"/><stop offset="100%" stop-color="#141820"/></linearGradient>
+  </defs>
+  <rect width="960" height="540" fill="url(#bg)"/>
+  <circle cx="480" cy="165" r="78" fill="#eef2f8"/>
+  <path fill="#6b7fa0" d="M310 275c42-55 128-78 170-78s128 23 170 78c28 32 44 95 44 150H266c0-55 16-118 44-150z"/>
+  <rect x="420" y="300" width="120" height="18" rx="5" fill="#d7e0ef"/>
+  <rect x="450" y="335" width="60" height="12" rx="4" fill="#b4c2d8"/>
+  <rect x="0" y="430" width="960" height="110" fill="#000" opacity="0.35"/>
+  <text x="48" y="490" fill="#e4eaf4" font-family="Georgia, serif" font-size="42" letter-spacing="10">MINGUO</text>
+  <text x="48" y="520" fill="#b8c4d8" font-family="sans-serif" font-size="18" letter-spacing="4">Republic Era</text>
+</svg>

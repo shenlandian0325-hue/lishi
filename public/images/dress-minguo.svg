@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-label="Republic dress ranks">
+  <rect width="640" height="400" fill="#222938"/>
+  <text x="40" y="48" fill="#e4eaf4" font-family="Georgia, serif" font-size="28" letter-spacing="3">MINGUO DRESS</text>
+  <rect x="36" y="80" width="130" height="240" rx="14" fill="#3a4558" stroke="#b8c4d8" stroke-width="2"/>
+  <rect x="182" y="80" width="130" height="240" rx="14" fill="#4a5a7a" stroke="#b8c4d8" stroke-width="2"/>
+  <rect x="328" y="80" width="130" height="240" rx="14" fill="#6b7a99" stroke="#b8c4d8" stroke-width="2"/>
+  <rect x="474" y="80" width="130" height="240" rx="14" fill="#8a96ad" stroke="#b8c4d8" stroke-width="2"/>
+  <text x="60" y="350" fill="#b8c4d8" font-size="14">Statesman</text>
+  <text x="210" y="350" fill="#b8c4d8" font-size="14">Scholar</text>
+  <text x="360" y="350" fill="#b8c4d8" font-size="14">Urban</text>
+  <text x="515" y="350" fill="#b8c4d8" font-size="14">Student</text>
+</svg>

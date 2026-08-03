@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-label="Song dynasty cover">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#2a5c58"/><stop offset="100%" stop-color="#0f1c1d"/></linearGradient>
+  </defs>
+  <rect width="960" height="540" fill="url(#bg)"/>
+  <path d="M0 350 Q240 280 480 340 T960 300 L960 540 L0 540 Z" fill="#4faaa3" opacity="0.45"/>
+  <g stroke="#d8fffa" stroke-width="4" fill="none" opacity="0.9">
+    <path d="M80 290 L80 420 L210 420"/>
+    <path d="M230 260 L230 420 L380 420 L380 280"/>
+    <path d="M420 230 L420 420 L590 420"/>
+    <path d="M630 250 L630 420 L800 420 L800 270"/>
+    <path d="M840 300 L840 420 L920 420"/>
+  </g>
+  <circle cx="720" cy="120" r="56" fill="#e8fffb" opacity="0.35"/>
+  <rect x="0" y="430" width="960" height="110" fill="#000" opacity="0.35"/>
+  <text x="48" y="490" fill="#d9fffa" font-family="Georgia, serif" font-size="48" letter-spacing="14">SONG</text>
+  <text x="48" y="520" fill="#b5e8e2" font-family="sans-serif" font-size="18" letter-spacing="4">Cityscape</text>
+</svg>

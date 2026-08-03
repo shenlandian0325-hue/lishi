@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-label="Yuan dynasty cover">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#2a457a"/><stop offset="100%" stop-color="#0d1422"/></linearGradient>
+  </defs>
+  <rect width="960" height="540" fill="url(#bg)"/>
+  <ellipse cx="480" cy="430" rx="160" ry="28" fill="#000" opacity="0.35"/>
+  <path fill="#f2f6ff" d="M350 390c-12-130 22-250 130-260s145 125 132 260c-2 32-32 48-74 48H424c-42 0-72-16-74-48z"/>
+  <path fill="none" stroke="#4d74c9" stroke-width="12" d="M415 190c42-22 95-22 138 0M405 255c54-32 118-32 160 0M400 320c58-28 128-28 170 0"/>
+  <circle cx="480" cy="220" r="32" fill="none" stroke="#2f5aad" stroke-width="10"/>
+  <rect x="0" y="430" width="960" height="110" fill="#000" opacity="0.35"/>
+  <text x="48" y="490" fill="#dce6ff" font-family="Georgia, serif" font-size="48" letter-spacing="14">YUAN</text>
+  <text x="48" y="520" fill="#b4c6ef" font-family="sans-serif" font-size="18" letter-spacing="4">Blue and White</text>
+</svg>

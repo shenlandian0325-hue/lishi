@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-label="Ming dynasty cover">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#6d201c"/><stop offset="100%" stop-color="#1a0b0a"/></linearGradient>
+  </defs>
+  <rect width="960" height="540" fill="url(#bg)"/>
+  <rect x="170" y="240" width="620" height="165" fill="#a32820"/>
+  <path d="M130 240 L480 110 L830 240 Z" fill="#e74c3c"/>
+  <path d="M190 240 L480 135 L770 240" fill="none" stroke="#ffd7c8" stroke-width="5" opacity="0.7"/>
+  <g fill="#ffe8dc">
+    <rect x="290" y="295" width="48" height="80"/>
+    <rect x="455" y="280" width="58" height="95"/>
+    <rect x="630" y="295" width="48" height="80"/>
+  </g>
+  <rect x="100" y="405" width="760" height="22" fill="#c0392b"/>
+  <rect x="0" y="430" width="960" height="110" fill="#000" opacity="0.35"/>
+  <text x="48" y="490" fill="#ffd9ce" font-family="Georgia, serif" font-size="48" letter-spacing="14">MING</text>
+  <text x="48" y="520" fill="#f0b8aa" font-family="sans-serif" font-size="18" letter-spacing="4">Forbidden City</text>
+</svg>

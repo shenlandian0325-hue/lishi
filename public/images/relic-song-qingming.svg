@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-label="Qingming riverside">
+  <rect width="640" height="400" fill="#1d3d3b"/>
+  <rect x="30" y="40" width="580" height="290" rx="10" fill="#e8f4f1"/>
+  <path d="M30 220 Q180 180 320 230 T610 210 L610 330 L30 330 Z" fill="#4faaa3" opacity="0.55"/>
+  <g stroke="#2f5f5a" stroke-width="3" fill="none">
+    <path d="M80 200 L80 300 L160 300"/>
+    <path d="M190 170 L190 300 L280 300 L280 190"/>
+    <path d="M320 150 L320 300 L430 300"/>
+    <path d="M470 175 L470 300 L560 300 L560 185"/>
+  </g>
+  <circle cx="500" cy="90" r="28" fill="#f0d27a" opacity="0.7"/>
+  <text x="28" y="370" fill="#d9fffa" font-family="Georgia, serif" font-size="26">Qingming Scroll</text>
+</svg>

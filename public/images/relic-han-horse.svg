@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-label="Flying horse">
+  <rect width="640" height="400" fill="#5a241f"/>
+  <ellipse cx="340" cy="310" rx="160" ry="24" fill="#000" opacity="0.3"/>
+  <path fill="#f0c49a" d="M120 250c40-70 120-105 205-90 50 8 90 35 125 68 18-32 50-55 90-48 24 4 42 22 38 46-8 65-90 88-150 76-32-5-50-20-65-38-40 32-100 50-150 36-52-14-82-38-93-50z"/>
+  <path fill="#e0a878" d="M520 195c32-10 66 4 72 32 10 36-22 68-64 74l-18-50c14-18 18-42 10-56z"/>
+  <circle cx="165" cy="318" r="14" fill="#d9a06a"/>
+  <text x="28" y="370" fill="#ffe6d4" font-family="Georgia, serif" font-size="26">Flying Horse</text>
+</svg>

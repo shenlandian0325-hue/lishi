@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-label="Tang dress ranks">
+  <rect width="640" height="400" fill="#3a2e0e"/>
+  <text x="40" y="48" fill="#ffe9b0" font-family="Georgia, serif" font-size="28" letter-spacing="3">TANG DRESS RANKS</text>
+  <rect x="36" y="80" width="130" height="240" rx="14" fill="#c9a227" stroke="#ffe9b0" stroke-width="2"/>
+  <rect x="182" y="80" width="130" height="240" rx="14" fill="#7b3fa0" stroke="#ffe9b0" stroke-width="2"/>
+  <rect x="328" y="80" width="130" height="240" rx="14" fill="#c0392b" stroke="#ffe9b0" stroke-width="2"/>
+  <rect x="474" y="80" width="130" height="240" rx="14" fill="#2e7d4f" stroke="#ffe9b0" stroke-width="2"/>
+  <text x="55" y="350" fill="#e8d08a" font-size="14">Emperor</text>
+  <text x="215" y="350" fill="#e8d08a" font-size="14">Purple</text>
+  <text x="365" y="350" fill="#e8d08a" font-size="14">Scarlet</text>
+  <text x="520" y="350" fill="#e8d08a" font-size="14">Green</text>
+</svg>

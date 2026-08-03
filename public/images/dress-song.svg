@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-label="Song dress ranks">
+  <rect width="640" height="400" fill="#163836"/>
+  <text x="40" y="48" fill="#d9fffa" font-family="Georgia, serif" font-size="28" letter-spacing="3">SONG DRESS RANKS</text>
+  <rect x="36" y="80" width="130" height="240" rx="14" fill="#1a6b66" stroke="#b5e8e2" stroke-width="2"/>
+  <rect x="182" y="80" width="130" height="240" rx="14" fill="#2f7d78" stroke="#b5e8e2" stroke-width="2"/>
+  <rect x="328" y="80" width="130" height="240" rx="14" fill="#4faaa3" stroke="#b5e8e2" stroke-width="2"/>
+  <rect x="474" y="80" width="130" height="240" rx="14" fill="#7eb8b3" stroke="#b5e8e2" stroke-width="2"/>
+  <text x="55" y="350" fill="#b5e8e2" font-size="14">Emperor</text>
+  <text x="210" y="350" fill="#b5e8e2" font-size="14">Official</text>
+  <text x="365" y="350" fill="#b5e8e2" font-size="14">Scholar</text>
+  <text x="520" y="350" fill="#b5e8e2" font-size="14">Townsfolk</text>
+</svg>

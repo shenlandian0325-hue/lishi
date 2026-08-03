@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-label="Qing dynasty cover">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#7a5c0c"/><stop offset="100%" stop-color="#1f1706"/></linearGradient>
+  </defs>
+  <rect width="960" height="540" fill="url(#bg)"/>
+  <path fill="#f0c53a" d="M290 120c85-42 295-42 380 0 32 20 48 54 42 100L690 420H270L248 220c-6-48 12-82 42-100z"/>
+  <path fill="none" stroke="#8a6410" stroke-width="10" d="M340 210c62-42 230-42 292 0M328 285c74-38 250-38 312 0M350 360c54-22 210-22 260 0"/>
+  <circle cx="480" cy="245" r="42" fill="#fff1b0"/>
+  <rect x="0" y="430" width="960" height="110" fill="#000" opacity="0.35"/>
+  <text x="48" y="490" fill="#ffe9a0" font-family="Georgia, serif" font-size="48" letter-spacing="14">QING</text>
+  <text x="48" y="520" fill="#e8cf7a" font-family="sans-serif" font-size="18" letter-spacing="4">Imperial Robe</text>
+</svg>

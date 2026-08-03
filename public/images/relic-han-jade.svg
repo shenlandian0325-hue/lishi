@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-label="Jade burial suit">
+  <rect width="640" height="400" fill="#5a241f"/>
+  <g transform="translate(220,45)">
+    <ellipse cx="100" cy="42" rx="48" ry="40" fill="#b8e0c8" stroke="#d4f0e0" stroke-width="3"/>
+    <rect x="45" y="78" width="110" height="150" rx="18" fill="#9fd0b4" stroke="#d4f0e0" stroke-width="3"/>
+    <rect x="10" y="95" width="36" height="110" rx="10" fill="#8fc4a8"/>
+    <rect x="154" y="95" width="36" height="110" rx="10" fill="#8fc4a8"/>
+    <rect x="58" y="225" width="34" height="95" rx="10" fill="#8fc4a8"/>
+    <rect x="108" y="225" width="34" height="95" rx="10" fill="#8fc4a8"/>
+    <g stroke="#d4af37" stroke-width="1.5" fill="none" opacity="0.85">
+      <path d="M60 100 H140 M60 130 H140 M60 160 H140 M60 190 H140"/>
+      <path d="M70 90 V210 M100 90 V210 M130 90 V210"/>
+      <path d="M65 42 H135 M100 20 V65"/>
+    </g>
+  </g>
+  <text x="28" y="370" fill="#ffe6d4" font-family="Georgia, serif" font-size="26">Jade Burial Suit</text>
+</svg>
