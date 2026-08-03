@@ -1,0 +1,8 @@
+services:
+  lishi:
+    build: .
+    image: lishi:latest
+    container_name: lishi
+    ports:
+      - "8080:80"
+    restart: unless-stopped

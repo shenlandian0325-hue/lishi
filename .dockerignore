@@ -1,0 +1,17 @@
+node_modules
+node
+dist
+.git
+.github
+*.log
+.dev.log
+.env
+.env.*
+.DS_Store
+Thumbs.db
+.idea
+.vscode
+coverage
+.cache
+scripts
+README.md
