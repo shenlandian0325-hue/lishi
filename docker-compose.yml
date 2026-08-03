@@ -3,6 +3,27 @@ services:
     build: .
     image: lishi:latest
     container_name: lishi
-    ports:
-      - "8080:80"
+    expose:
+      - "80"
     restart: unless-stopped
+
+  caddy:
+    image: caddy:2.9-alpine
+    container_name: lishi-caddy
+    restart: unless-stopped
+    ports:
+      - "80:80"
+      - "443:443"
+      - "443:443/udp"
+    environment:
+      DOMAIN: ${DOMAIN:-localhost}
+    volumes:
+      - ./docker/Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+    depends_on:
+      - lishi
+
+volumes:
+  caddy_data:
+  caddy_config:

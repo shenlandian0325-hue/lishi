@@ -18,6 +18,9 @@ preview_*.log
 .env.*
 !.env.example
 
+# docker local overrides
+docker-compose.override.yml
+
 # editor / OS
 .DS_Store
 Thumbs.db
